@@ -10,6 +10,9 @@ _För allt som är specifikt för forumdelen_
 * **[CSS]**
 _För allt sådant som direkt rör stilmallar_
 
+* **[Gfx]**
+_För allt sådant som direkt rör grafik_
+
 * **[BuddyPress]**
 _För allt som är specifikt för BuddyPress_
 
