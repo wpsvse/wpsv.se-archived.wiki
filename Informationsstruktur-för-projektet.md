@@ -15,3 +15,5 @@ För att få en bättre känsla av uppbyggnaden så följer här tänkt informat
   * **WPSverige@Twitter**
   * **Senaste gruppaktiviteten** (BuddyPress)
   * **RSS-agg** för **senaste blogginläggen** i den svenska bloggsfären.
+* Visa den senaste aktiviteten från forumet. Detta tillsammans med medlemsinformation och global inloggning.
+* En sidfot med widgets (innehåll kan var t.ex senaste kommentarer, sociala ikoner, osv.)
