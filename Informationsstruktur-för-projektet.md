@@ -1,4 +1,4 @@
-För att få en bättre känsla av uppbyggnaden så följer här tänkt informationsstruktur med förklaringar.
+För att få en bättre känsla av uppbyggnaden så följer här tänkt informationsstruktur med förklaringar. Ändras efter behov.
 
 ### Hem (Startsidan)
 * Presentation av vad WordPress Sverige är (kan vara både visuellt och med text).
