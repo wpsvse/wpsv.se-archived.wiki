@@ -1,0 +1,14 @@
+För att få en bättre känsla av uppbyggnaden så följer här tänkt informationsstruktur med förklaringar.
+
+### Hem (Startsidan)
+* Presentation av vad WordPress Sverige är (kan vara både visuellt och med text).
+* Erbjud dom senaste WordPress-paketen för nedladdning (Svenska, Officiella, Svenska språkfiler)
+* Genvägar för snabb åtkomst till olika delar av portalen.
+  
+  * **Support** - Hur får man support?, Vanliga frågor för WordPress, Dokumentation, Presentera forumet och hur man tar del av support i detta.
+
+  * **Forum** - Självförklarande, tar besökaren direkt till forumet som är den mest använda portaldelen.
+
+  * **Filer** - Även detta rätt självförklarande. Tar besökaren till filer för nedladdning.
+
+  * **Community** - Denna del tar besökaren till BuddyPress-specifika delar, förslagsvis är första anhalt aktivitetsflödet i BP.
