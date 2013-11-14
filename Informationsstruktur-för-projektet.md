@@ -11,6 +11,7 @@ För att få en bättre känsla av uppbyggnaden så följer här tänkt informat
 * Visa dom senaste X antal nyheter för att snabbt erbjuda den senaste informationen om nyheter.
 * Utrymme för sponsringsbanner (i dagsläget FSdata).
 * Bjud in besökaren genom att visa flikat innehåll från olika delar av portalen.
+  * **Senaste från bloggen**
   * **Senaste filerna**
   * **WPSverige@Twitter**
   * **Senaste gruppaktiviteten** (BuddyPress)
