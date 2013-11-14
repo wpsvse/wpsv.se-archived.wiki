@@ -1,0 +1,41 @@
+## Inledning
+
+Grundmålet är att så snart som möjligt återskapa det som tidigare fanns på wpsv.se, men i ny kostym och med ny mjukvara för forum. Här kommer aspekten med att skapa funktionalitet för funktioner som tidigare fanns, men då i t.ex vBulletin. Alla specialfunktioner har tidigare varit "inbyggda" i temat. Det kan vara bra att dela upp dessa efter portaldelar och flytta ut dom som tillägg, samt att säkra upp och förbättra där det behövs.
+
+Alla tidigare funktioner finns att hitta under branch 3.0.
+
+## Ny grunddesign
+
+Eftersom vi vill ha alla delar responsiva så är det enklaste och effektivaste att skapa en ny grunddesign, det utifrån vad vi kommer fram till med skissar i [#16](https://github.com/EyesX/wordpress-sverige-dev/issues/16) . Vi använder sedan ramverk för att få en grovgrund att jobba med. Vi har här valt Bootstrap 3 och Underscores.
+
+1. **Kom överens om en skiss att jobba emot.**
+2. **Skapa grundmallar i html/css/js utifrån vald skiss.**
+  1. **Generella mallar för;**
+    1. Startsida
+    2. Sida med sidofält
+    3. Sida, fullbredd
+    4. Inlägg
+    5. Kommentarer
+    6. Sökresultat
+    7. Arkiv
+    8. Formulär _(kommentarer/forumsvar/uppföljning/kontakt)_
+    9. Widgets
+  2. **Utökade mallar för;**
+    1. Forumstartsida
+    2. Forumkategori
+    3. Foruminlägg
+    4. Forum, sökresultat
+    5. Medlemsprofiler
+    6. Aktiviteter _(BuddyPress)_
+    7. Grupper _(BuddyPress)_
+    8. Gruppforum _(BuddyPress/bbPress)_
+    9. Filarkiv, startsida
+    10. Filarkiv, kategori
+    11. Filarkiv, "single"
+    12. Filarkiv, sökresultat
+    13. Ärendesystem, startsida
+    14. Ärendesystem, kategori
+    15. Ärendesystem, "single"
+    16. Ärendesystem, sökresultat
+    17. Ärendesystem, kommentarer _(uppföljning)_
+3. **Slå samman grundmallar med Underscores ramverk.**
