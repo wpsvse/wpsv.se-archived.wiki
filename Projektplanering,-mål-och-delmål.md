@@ -4,7 +4,7 @@ Grundmålet är att så snart som möjligt återskapa det som tidigare fanns på
 
 Alla tidigare funktioner finns att hitta under branch 3.0.
 
-Se följande wiki-post för informationsstruktur https://github.com/EyesX/wordpress-sverige-dev/wiki/Informationsstruktur-f%C3%B6r-projektet
+Se följande wiki för informationsstruktur https://github.com/EyesX/wordpress-sverige-dev/wiki/Informationsstruktur-f%C3%B6r-projektet
 
 ## Ny grunddesign
 
