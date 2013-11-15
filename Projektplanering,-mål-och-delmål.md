@@ -4,6 +4,8 @@ Grundmålet är att så snart som möjligt återskapa det som tidigare fanns på
 
 Alla tidigare funktioner finns att hitta under branch 3.0.
 
+Se följande wiki-post för informationsstruktur https://github.com/EyesX/wordpress-sverige-dev/wiki/Informationsstruktur-f%C3%B6r-projektet
+
 ## Ny grunddesign
 
 Eftersom vi vill ha alla delar responsiva så är det enklaste och effektivaste att skapa en ny grunddesign, det utifrån vad vi kommer fram till med skissar i [#16](https://github.com/EyesX/wordpress-sverige-dev/issues/16) . Vi använder sedan ramverk för att få en grovgrund att jobba med. Vi har här valt Bootstrap 3 och Underscores.
