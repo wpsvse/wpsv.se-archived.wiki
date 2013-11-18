@@ -43,10 +43,10 @@ För att få en bättre känsla av uppbyggnaden så följer här tänkt informat
 * **Prenumerationer** - Information för prenumerationer via RSS, e-post och Tapatalk.
 
 ## Forum
-* Forumindex - Ett klassiskt forumindex där alla forumsektioner visas kategorivis med forumbeskrivningar, snabbstatistik för vardera forum, senaste aktivitet. Viktiga delar att göra tydliga är en sökpanel och med bbPress kan man även ha globala knappar för att skapa inlägg, vilket kan vara en fördel att ha även i forumindex.
-* Forumkategori - Samma upplägg som forumindex, fast på kategorinivå.
-* Enskilda ämnen - Även här använder vi ett klassiskt forumupplägg där folk känner igen sig. Bra tillägg kan vara att fixa delningsknappar för t.ex Facebook, Twitter osv.
-* Forumsök - Ge sökresultaten ett lättöverskådligt upplägg.
+* **Forumindex** - Ett klassiskt forumindex där alla forumsektioner visas kategorivis med forumbeskrivningar, snabbstatistik för vardera forum, senaste aktivitet. Viktiga delar att göra tydliga är en sökpanel och med bbPress kan man även ha globala knappar för att skapa inlägg, vilket kan vara en fördel att ha även i forumindex.
+* **Forumkategori** - Samma upplägg som forumindex, fast på kategorinivå.
+* **Enskilda ämnen** - Även här använder vi ett klassiskt forumupplägg där folk känner igen sig. Bra tillägg kan vara att fixa delningsknappar för t.ex Facebook, Twitter osv.
+* **Forumsök** - Ge sökresultaten ett lättöverskådligt upplägg.
 
 ## Community
 
