@@ -23,5 +23,6 @@ För att få en bättre känsla av uppbyggnaden så följer här tänkt informat
 * **Om WordPress Sverige** - Allmän information och historia av WPSV. Förklaring för var WordPress Sverige står i communityn och vad vi står för som portal.
 * **Förhållningsregler** - Allmänna regler för användning av portalen.
 * **Cookies och integritet** - Information för hur cookies används på wpsv.se och hur användarnas information används.
+* **Vanliga frågor** - Vanliga frågor för användning av funktionerna på WordPress Sverige.
 * **Kontaktsida** - Kontaktsida för att kunna komma i kontakt med forumledare, admins och ansvariga.
 * **Prenumerationer** - Information för prenumerationer via RSS, e-post och Tapatalk.
