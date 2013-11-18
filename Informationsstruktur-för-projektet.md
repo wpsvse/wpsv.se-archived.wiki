@@ -1,5 +1,16 @@
 För att få en bättre känsla av uppbyggnaden så följer här tänkt informationsstruktur med förklaringar. Ändras efter behov.
 
+**Innehåll**:
+* [Hem (Startsida)](#hem-startsidan)
+* [Hem (Undersidor)](https://github.com/EyesX/wordpress-sverige-dev/wiki/Informationsstruktur-f%C3%B6r-projektet#hem-undersidor)
+* [Forum]()
+* [Community]()
+* [Community (Undersidor)]()
+* [Support]()
+* [Support (Undersidor)]()
+* [Filer]()
+* [Blogg]()
+
 ## Hem (Startsidan)
 * Presentation av vad WordPress Sverige är (kan vara både visuellt och med text).
 * Erbjud dom senaste WordPress-paketen för nedladdning (Svenska, Officiella, Svenska språkfiler).
