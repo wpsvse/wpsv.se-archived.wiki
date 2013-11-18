@@ -64,3 +64,9 @@ Tidigare har den mesta av extra funktionalitet legat direkt i temat. Detta bör 
   2. **Kategorisering** - Egna taxanomier.
   3. **Ärendehantering** - Möjligheten att enkelt hantera ärenden via admin (ändra status osv).
   4. **Frontend posting** - Användare ska kunna posta ärenden från frontend. Alternativ baserat på användarroll. Här har vi tidigare använt GravityForms (licensen finns fortfarande).
+3. **Extra forumtillägg** - Tillägg som behövs för att göra bbPress till ett fullgott forum.
+  1. **Inläggsrapportering** [#21](https://github.com/EyesX/wordpress-sverige-dev/issues/21)
+     * Skapa funktion för att tillåta rapportering av inlägg som t.ex bryter mot reglerna.
+     * Moderatorer och forumledare ska få notifikation om rapportering via mail.
+     * Ska vara synligt som t.ex en liten varningsikon vid varje inlägg i forumet.
+  1. **Markera som löst** [#9](https://github.com/EyesX/wordpress-sverige-dev/issues/9)
