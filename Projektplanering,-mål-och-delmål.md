@@ -47,8 +47,13 @@ Eftersom vi vill ha alla delar responsiva så är det enklaste och effektivaste 
 Tidigare har den mesta av extra funktionalitet legat direkt i temat. Detta bör nu istället flyttas ut som egna tillägg så att vi enklare kan hantera och felsöka dessa. Att tänka på är att inget av dessa tillägg bör generellt ha någon inline CSS. Alla tidigare funktioner finns att hittas under [Branch 3.0](https://github.com/EyesX/wordpress-sverige-dev/tree/3.0)
 
 1. **Filarkiv** - Skapa utifrån en egen posttyp.
-  1. **Filarkiv** - Huvudsida som visa senaste tillgängliga nedladdningar.
+  1. **Filer** - Huvudsida som visar senaste tillgängliga nedladdningar.
   2. **Kategorisering** - Egen taxanomi.
-  3. **Filtaggar** - Egen taxanomi.
-  4. **Filtrering** - Skapa alternativ för att filtrera vilka filer som visas (t.ex nyaste/äldsta, fallande/stigande)
-  6. 
+  3. **Kategoriikoner** - Visa visuellt vilken kategori en viss fil tillhör.
+  4. **Filtaggar** - Egen taxanomi.
+  5. **Filtrering** - Skapa alternativ för att filtrera vilka filer som visas (t.ex nyaste/äldsta, fallande/stigande)
+  7. **Redirect download** - Skapa en omdirigering till filnedladdning för efterfrågad fil.
+  8. **Uppladdning** - Hantering för uppladdning av filer publikt (och via admin). Här har vi tidigare använt GravityForms (licensen finns fortfarande).
+2. **Ärendesystem** - Skapa utifrån en egen posttyp.
+  1. **Tracker** - Huvudsida som visar ärenden uppdelat på projekt med filtreringsalternativ.
+  2. **Kategorisering** - Egna taxanomier.
