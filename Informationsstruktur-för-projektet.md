@@ -1,5 +1,7 @@
 För att få en bättre känsla av uppbyggnaden så följer här tänkt informationsstruktur med förklaringar. Ändras efter behov.
 
+***
+
 **Innehåll**:
 * [Hem (Startsida)](https://github.com/EyesX/wordpress-sverige-dev/wiki/Informationsstruktur-f%C3%B6r-projektet#hem-startsidan)
 * [Hem (Undersidor)](https://github.com/EyesX/wordpress-sverige-dev/wiki/Informationsstruktur-f%C3%B6r-projektet#hem-undersidor)
@@ -10,6 +12,8 @@ För att få en bättre känsla av uppbyggnaden så följer här tänkt informat
 * [Support (Undersidor)](https://github.com/EyesX/wordpress-sverige-dev/wiki/Informationsstruktur-f%C3%B6r-projektet#support-undersidor)
 * [Filer](https://github.com/EyesX/wordpress-sverige-dev/wiki/Informationsstruktur-f%C3%B6r-projektet#filer)
 * [Blogg](https://github.com/EyesX/wordpress-sverige-dev/wiki/Informationsstruktur-f%C3%B6r-projektet#blogg)
+
+***
 
 ## Hem (Startsidan)
 * Presentation av vad WordPress Sverige är (kan vara både visuellt och med text).
