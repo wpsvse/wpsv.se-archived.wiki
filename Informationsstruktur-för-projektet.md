@@ -26,3 +26,17 @@ För att få en bättre känsla av uppbyggnaden så följer här tänkt informat
 * **Vanliga frågor** - Vanliga frågor för användning av funktionerna på WordPress Sverige.
 * **Kontaktsida** - Kontaktsida för att kunna komma i kontakt med forumledare, admins och ansvariga.
 * **Prenumerationer** - Information för prenumerationer via RSS, e-post och Tapatalk.
+
+### Forum
+
+### Community
+
+### Community (Undersidor)
+
+### Support
+
+### Support (Undersidor)
+
+### Filer
+
+### Blogg
