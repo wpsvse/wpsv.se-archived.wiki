@@ -49,8 +49,17 @@ För att få en bättre känsla av uppbyggnaden så följer här tänkt informat
 * **Forumsök** - Ge sökresultaten ett lättöverskådligt upplägg.
 
 ## Community
-
+* Index - Visar BuddyPress aktivitetsflöde, med bland annat gruppaktiviteter, forumaktiviteter, profiler osv.
 ## Community (Undersidor)
+* **Bli medlem** - Medlemsregistrering för nya medlemmar (visas endast om icke inloggad).
+* **Mitt konto** - Konto, inställningar, profil osv. för medlemmar (visas endast om inloggad).
+* **Privata meddelanden** - Självförklarande. BuddyPress PM-system.
+* **Vänner** - BuddyPress vänlistor (visas endast om inloggad).
+* **Grupper** - Listning av alla grupper i BuddyPress.
+  * **Skapa grupp** - BuddyPress sida för att skapa en ny grupp (visas endast om inloggad)
+* **Gruppforum** - Listning av alla gruppforum (samma visning som forumkategori).
+* **Översättning** - En sida som listar olika huvudprojekt från GlotPress. Formulär för att ladda upp språkfiler (POT) för tillägg/teman man önskar översätta eller vill ha hjälp med att översätta.
+  * **GlotPress (översättningsplattform)** - Installation av GlotPress mot WordPress användartabeller.
 
 ## Support
 
