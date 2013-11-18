@@ -49,7 +49,7 @@ För att få en bättre känsla av uppbyggnaden så följer här tänkt informat
 * **Forumsök** - Ge sökresultaten ett lättöverskådligt upplägg.
 
 ## Community
-* Index - Visar BuddyPress aktivitetsflöde, med bland annat gruppaktiviteter, forumaktiviteter, profiler osv.
+* **Index** - Visar BuddyPress aktivitetsflöde, med bland annat gruppaktiviteter, forumaktiviteter, profiler osv.
 ## Community (Undersidor)
 * **Bli medlem** - Medlemsregistrering för nya medlemmar (visas endast om icke inloggad).
 * **Mitt konto** - Konto, inställningar, profil osv. för medlemmar (visas endast om inloggad).
