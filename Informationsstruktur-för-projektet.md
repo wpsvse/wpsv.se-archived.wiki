@@ -18,3 +18,10 @@ För att få en bättre känsla av uppbyggnaden så följer här tänkt informat
   * **RSS-agg** för **senaste blogginläggen** i den svenska bloggsfären.
 * Visa den senaste aktiviteten från forumet. Detta tillsammans med medlemsinformation och global inloggning.
 * En sidfot med widgets (innehåll kan var t.ex senaste kommentarer, sociala ikoner, osv.)
+
+### Hem (Undersidor)
+* **Om WordPress Sverige** - Allmän information och historia av WPSV. Förklaring för var WordPress Sverige står i communityn och vad vi står för som portal.
+* **Förhållningsregler** - Allmänna regler för användning av portalen.
+* **Cookies och integritet** - Information för hur cookies används på wpsv.se och hur användarnas information används.
+* **Kontaktsida** - Kontaktsida för att kunna komma i kontakt med forumledare, admins och ansvariga.
+* **Prenumerationer** - Information för prenumerationer via RSS, e-post och Tapatalk.
