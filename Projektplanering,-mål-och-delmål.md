@@ -57,3 +57,5 @@ Tidigare har den mesta av extra funktionalitet legat direkt i temat. Detta bör 
 2. **Ärendesystem** - Skapa utifrån en egen posttyp.
   1. **Tracker** - Huvudsida som visar ärenden uppdelat på projekt med filtreringsalternativ.
   2. **Kategorisering** - Egna taxanomier.
+  3. **Ärendehantering** - Möjligheten att enkelt hantera ärenden via admin (ändra status osv).
+  4. **Frontend posting** - Användare ska kunna posta ärenden från frontend. Alternativ baserat på användarroll. Här har vi tidigare använt GravityForms (licensen finns fortfarande).
