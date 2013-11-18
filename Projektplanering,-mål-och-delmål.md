@@ -40,6 +40,11 @@ Eftersom vi vill ha alla delar responsiva så är det enklaste och effektivaste 
     15. Ärendesystem, "single"
     16. Ärendesystem, sökresultat
     17. Ärendesystem, kommentarer _(uppföljning)_
+    18. Wiki, startsida, dokument uppdelade efter kategorier _(använder Wiki från WPMUdev)_
+    19. Wiki, kategori
+    20. Wiki, "single"
+    21. Wiki, sökresultat
+    22. Wiki, kommentarer _(diskussion för dokument)_
 3. **Slå samman grundmallar med Underscores ramverk.**
 
 ## Extra funktionalitet (tillägg)
