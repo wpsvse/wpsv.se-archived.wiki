@@ -11,7 +11,7 @@ Se följande wiki för informationsstruktur https://github.com/EyesX/wordpress-s
 Eftersom vi vill ha alla delar responsiva så är det enklaste och effektivaste att skapa en ny grunddesign, det utifrån vad vi kommer fram till med skissar i [#16](https://github.com/EyesX/wordpress-sverige-dev/issues/16) . Vi använder sedan ramverk för att få en grovgrund att jobba med. Vi har här valt Bootstrap 3 och Underscores.
 
 1. **Kom överens om en skiss att jobba emot** [#16](https://github.com/EyesX/wordpress-sverige-dev/issues/16)
-1. **Ny unik logotyp** [#15](https://github.com/EyesX/wordpress-sverige-dev/issues/15)
+1. **Skapa ny unik logotyp** [#15](https://github.com/EyesX/wordpress-sverige-dev/issues/15)
 2. **Skapa grundmallar i html/css/js utifrån vald skiss.**
   1. **Generella mallar för;**
     1. Startsida
