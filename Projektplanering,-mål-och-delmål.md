@@ -71,4 +71,4 @@ Tidigare har den mesta av extra funktionalitet legat direkt i temat. Detta bör 
      * Moderatorer och forumledare ska få notifikation om rapportering via mail.
      * Ska vara synligt som t.ex en liten varningsikon vid varje inlägg i forumet.
   1. **Markera som löst/Uppskattningssystem** [#9](https://github.com/EyesX/wordpress-sverige-dev/issues/9)/[#10](https://github.com/EyesX/wordpress-sverige-dev/issues/10)
-    * Forumanvändare ska kunna markera behjälpliga svar i forumet och på så sätt även ge svarsförfattaren "uppskattningspoäng". Ämnesskaparen kan markera ett svar som "det som löste dennes frågeställning". 
+    * Forumanvändare ska kunna markera behjälpliga svar i forumet och på så sätt även ge svarsförfattaren "uppskattningspoäng". Ämnesskaparen och moderatorer/admins kan markera ett svar som "det som löste dennes frågeställning". 
