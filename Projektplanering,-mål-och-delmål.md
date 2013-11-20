@@ -2,7 +2,7 @@
 
 Grundmålet är att så snart som möjligt återskapa det som tidigare fanns på wpsv.se, men i ny kostym och med ny mjukvara för forum. Här kommer aspekten med att skapa funktionalitet för funktioner som tidigare fanns, men då i t.ex vBulletin. Alla specialfunktioner har tidigare varit "inbyggda" i temat. Det kan vara bra att dela upp dessa efter portaldelar och flytta ut dom som tillägg, samt att säkra upp och förbättra där det behövs.
 
-Alla tidigare funktioner finns att hitta under branch 3.0.
+Alla tidigare funktioner finns att hitta under [Branch 3.0](https://github.com/EyesX/wordpress-sverige-dev/tree/3.0).
 
 Se följande wiki för informationsstruktur https://github.com/EyesX/wordpress-sverige-dev/wiki/Informationsstruktur-f%C3%B6r-projektet
 
