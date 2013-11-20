@@ -71,7 +71,7 @@ För att få en bättre känsla av uppbyggnaden så följer här tänkt informat
 * **Supportmall** - En supportmall hur man förbereder sig för att få support för WordPress i forumet
 
 ## Filer
-* **Index** - En sida som visar dom senaste 10-15 filerna för nedladdning oavsett kategori. Anpassad sidopanel med populära filer, kategorilistning.
+* **Index** - En sida som visar dom senaste 10-15 filerna för nedladdning oavsett kategori, det tillsammans med ett stort tydligt sökfält för att bjuda in till att enkelt hitta det man söker. Anpassad sidopanel med populära filer, kategorilistning.
 * **Filkategori** - Visar filer per kategori.
 * **Filtagg** - Visar filer per tagg.
 * **Enskild fil** - Visning av enskild fil för nedladdning med en nedladdningsknapp, meta för filen, länkar och erkännande för skapande.
@@ -80,3 +80,7 @@ För att få en bättre känsla av uppbyggnaden så följer här tänkt informat
   * **Information för filuppladdningar** - En sida med förklaringar och information för den som vill lägga till filer i filarkivet.
 
 ## Blogg
+* **Index** - Visar dom senaste 10 inläggen.
+* **Kategori** - Visar inlägg ur specifik kategori.
+* **Tagg** - Visar inlägg baserat på specifik tagg.
+* **Enskilt inlägg** - Visar enskilda blogginlägg och möjligheten att kommentera och dela.
