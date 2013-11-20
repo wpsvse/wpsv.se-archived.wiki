@@ -66,10 +66,17 @@ För att få en bättre känsla av uppbyggnaden så följer här tänkt informat
 * **Index** - En sida som består av ett antal presentationer och information för hur man kan få support för WordPress. _Presentationerna motsvarar undersidorna._
 
 ## Support (Undersidor)
-  * **Dokumentation** - Den svenska dokumentationen för WordPress.
-  * **Vanliga frågor för WordPress** - En klassisk FAQ där man listar svar för dom frågor som uppkommer oftast.
-  * **Supportmall** - En supportmall hur man förbereder sig för att få support för WordPress i forumet
+* **Dokumentation** - Den svenska dokumentationen för WordPress.
+* **Vanliga frågor för WordPress** - En klassisk FAQ där man listar svar för dom frågor som uppkommer oftast.
+* **Supportmall** - En supportmall hur man förbereder sig för att få support för WordPress i forumet
 
 ## Filer
+* **Index** - En sida som visar dom senaste 10-15 filerna för nedladdning oavsett kategori. Anpassad sidopanel med populära filer, kategorilistning.
+* **Filkategori** - Visar filer per kategori.
+* **Filtagg** - Visar filer per tagg.
+* **Enskild fil** - Visning av enskild fil för nedladdning med en nedladdningsknapp, meta för filen, länkar och erkännande för skapande.
+* **Filsök** - Sökresultat för filer, markerat efter vilken kategori dom tillhör.
+* **Filuppladdning** - Sida med formulär för att lägga till filer i filarkivet.
+  * **Information för filuppladdningar** - En sida med förklaringar och information för den som vill lägga till filer i filarkivet.
 
 ## Blogg
