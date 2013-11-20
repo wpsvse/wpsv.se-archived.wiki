@@ -56,6 +56,10 @@ För att få en bättre känsla av uppbyggnaden så följer här tänkt informat
 * **Mitt konto** - Konto, inställningar, profil osv. för medlemmar (visas endast om inloggad).
 * **Privata meddelanden** - Självförklarande. BuddyPress PM-system.
 * **Vänner** - BuddyPress vänlistor (visas endast om inloggad).
+* **Nyheter** - Nyheter och notiser för WordPress och WordPress Sverige.
+  * **Kategorivisning** - Kategorispecifik visning av nyheter.
+  * **Taggvisning** - Taggspecifik visning av nyheter.
+  * **Enskilda nyheter** - Enskilda inlägg under nyheter.
 * **Grupper** - Listning av alla grupper i BuddyPress.
   * **Skapa grupp** - BuddyPress sida för att skapa en ny grupp (visas endast om inloggad)
 * **Gruppforum** - Listning av alla gruppforum (samma visning som forumkategori).
