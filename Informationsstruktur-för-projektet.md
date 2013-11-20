@@ -64,6 +64,8 @@ För att få en bättre känsla av uppbyggnaden så följer här tänkt informat
 
 ## Support/Support (Undersidor)
 * **Index** - En sida som består av ett antal presentationer och information för hur man kan få support för WordPress. _Presentationerna motsvarar undersidorna._
+
+## Support (Undersidor)
   * **Dokumentation** - Den svenska dokumentationen för WordPress.
   * **Vanliga frågor för WordPress** - En klassisk FAQ där man listar svar för dom frågor som uppkommer oftast.
   * **Supportmall** - En supportmall hur man förbereder sig för att få support för WordPress i forumet
