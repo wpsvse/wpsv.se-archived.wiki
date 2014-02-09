@@ -25,12 +25,10 @@ För att få en bättre känsla av uppbyggnaden så följer här tänkt informat
   * **Community** - Denna del tar besökaren till BuddyPress-specifika delar, förslagsvis är första anhalt aktivitetsflödet i BP.
 * Visa dom senaste X antal nyheter för att snabbt erbjuda den senaste informationen om nyheter.
 * Utrymme för sponsringsbanner (i dagsläget FSdata).
-* Bjud in besökaren genom att visa flikat innehåll från olika delar av portalen.
-  * **Senaste från bloggen**
-  * **Senaste filerna**
-  * **WPSverige@Twitter**
-  * **Senaste gruppaktiviteten** (BuddyPress)
-  * **RSS-agg** för **senaste blogginläggen** i den svenska bloggsfären.
+* Bjud in besökaren genom att visa aktivitetsflödet från portalen (BuddyPress).
+* Visa senaste från bloggen
+* WPSverige@Twitter (footer)
+* RSS-agg för senaste blogginläggen i den svenska bloggsfären.
 * Visa den senaste aktiviteten från forumet. Detta tillsammans med medlemsinformation och global inloggning.
 * En sidfot med widgets (innehåll kan var t.ex senaste kommentarer, sociala ikoner, osv.)
 
