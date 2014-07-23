@@ -3,11 +3,11 @@ WordPress Sverige
 
 Uvecklingsversion av WordPress Sverige. Det här är ett försök till samlad utveckling av WordPress Sveriges communityportal. 
 
-För diskussioner, använd [ärendesystemet (Issues)](https://github.com/EyesX/wordpress-sverige-dev/issues). Var inte rädda för att tycka till och säga ert!
+För diskussioner, använd [ärendesystemet (Issues)](https://github.com/wpsvse/wpsv.se/issues). Var inte rädda för att tycka till och säga ert!
 
-* [Informationsstruktur](https://github.com/EyesX/wordpress-sverige-dev/wiki/Informationsstruktur-f%C3%B6r-projektet)
-* [Projektplanering, mål och delmål](https://github.com/EyesX/wordpress-sverige-dev/wiki/Projektplanering,-m%C3%A5l-och-delm%C3%A5l)
-* [Allmän issue-tråd för diskussioner kring planering, tilldelning osv.](https://github.com/EyesX/wordpress-sverige-dev/issues/22)
+* [Informationsstruktur](https://github.com/wpsvse/wpsv.se/wiki/Informationsstruktur-f%C3%B6r-projektet)
+* [Projektplanering, mål och delmål](https://github.com/wpsvse/wpsv.se/wiki/Projektplanering,-m%C3%A5l-och-delm%C3%A5l)
+* [Allmän issue-tråd för diskussioner kring planering, tilldelning osv.](https://github.com/wpsvse/wpsv.se/issues/22)
 
 Grund till föreslagna förändringar
 ==================================
