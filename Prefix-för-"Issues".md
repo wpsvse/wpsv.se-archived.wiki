@@ -13,9 +13,6 @@ _För allt sådant som direkt rör stilmallar_
 * **[Gfx]**
 _För allt sådant som direkt rör grafik_
 
-* **[bbPress]**
-_För allt som är specifikt för bbPress_
-
 * **[BuddyPress]**
 _För allt som är specifikt för BuddyPress_
 
