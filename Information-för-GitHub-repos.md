@@ -1,6 +1,6 @@
 # Intro
 
-För den icke invigda har vi försökt att göra det så enkelt som möjligt att hjälpa till i den del man önskar. Vi har gjort detta genom att dela upp alla specifika delar i egna repos. Det innebär att varje tillägg för WordPress har en egen repo, temat har en egen repo och allt samlas tillsammans under  [huvudrepon](https://github.com/wpsvse/wpsv.se) med så kallade submodules.
+För den icke invigda har vi försökt att göra det så enkelt som möjligt att hjälpa till i den del man önskar. Vi har gjort detta genom att dela upp alla specifika delar i egna repos. Det innebär att varje tillägg för WordPress Sverige har en egen repo, temat har en egen repo och allt samlas tillsammans under  [huvudrepon](https://github.com/wpsvse/wpsv.se) med så kallade submodules.
 
 _Tack vare detta upplägg så ska man vara medveten om att man kanske inte får den senaste versionen av alla filer i huvudrepon. Den uppdateras dock kontinuerligt._
 
