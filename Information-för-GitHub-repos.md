@@ -24,6 +24,8 @@ Tillgängliga repos:
 * [wpsvse/wpsvse-slider](https://github.com/wpsvse/wpsvse-slider) - Repo för sliderposttyp
 * [wpsvse/wpsvse-mark-resolved](https://github.com/wpsvse/wpsvse-mark-resolved) - Repo för forumtillägg med funktionalitet för att markera ämnen som lösta
 
+_(Klona temat till /wp-content/themes/, klona tillägg till /wp-content/plugins/)_
+
 # Externa tillägg
 
 WordPress Sverige använder ett antal externa tillägg för funktionalitet. Du ser vilka det är nedan. Temat ska fungera oavsett om dessa tillägg är installerade. För bästa resultat bör dessa vara installerade och aktiverade.
