@@ -34,4 +34,4 @@ WordPress Sverige använder ett antal externa tillägg för funktionalitet. Du s
 * [bbPress Like Button](https://wordpress.org/plugins/bbpress-like-button/)
 * [Download Monitor](https://wordpress.org/plugins/download-monitor/)
 * [GD bbPress Tools](https://wordpress.org/plugins/gd-bbpress-tools/)
-* Wiki by WPMU Dev [(Gratisversionen)](https://wordpress.org/plugins/wordpress-wiki-plugin/)
+* Wiki by WPMU Dev ([Gratisversionen](https://wordpress.org/plugins/wordpress-wiki-plugin/))
