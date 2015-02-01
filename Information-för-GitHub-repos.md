@@ -8,7 +8,7 @@ _Tack vare detta upplägg så ska man vara medveten om att man kanske inte får 
 
 # Använda/bidra till våra repos
 
-_Det finns olika sätt att använda våra repos. _
+_Det finns olika sätt att använda våra repos._
 
 ### Vill du ge feedback
 
@@ -19,7 +19,19 @@ Klona vår huvudrepo och få med allt, tema och tillägg. Har du en egen install
 Om du vill bidra med kod så är det bästa att forka våra specifika repos för att få den senaste versionen av alla filer.
 
 Tillgängliga repos:
-* wpsvse/wpsvse - Repo för tema
-* wpsvse/wpsvse-blog - Repo för bloggposttyp
-* wpsvse/wpsvse-slider - Repo för sliderposttyp
-* wpsvse/wpsvse-mark-resolved - Repo för forumtillägg med funktionalitet för att markera ämnen som lösta
+* [wpsvse/wpsvse](https://github.com/wpsvse/wpsvse) - Repo för tema
+* [wpsvse/wpsvse-blog](https://github.com/wpsvse/wpsvse-blog) - Repo för bloggposttyp
+* [wpsvse/wpsvse-slider](https://github.com/wpsvse/wpsvse-slider) - Repo för sliderposttyp
+* [wpsvse/wpsvse-mark-resolved](https://github.com/wpsvse/wpsvse-mark-resolved) - Repo för forumtillägg med funktionalitet för att markera ämnen som lösta
+
+# Externa tillägg
+
+WordPress Sverige använder ett antal externa tillägg för funktionalitet. Du ser vilka det är nedan. Temat ska fungera oavsett om dessa tillägg är installerade. För bästa resultat bör dessa vara installerade och aktiverade.
+
+* [bbPress](https://wordpress.org/plugins/bbpress/)
+* [BuddyPress](https://wordpress.org/plugins/buddypress/)
+* [bbPress - Report Content](https://wordpress.org/plugins/bbpress-report-content/)
+* [bbPress Like Button](https://wordpress.org/plugins/bbpress-like-button/)
+* [Download Monitor](https://wordpress.org/plugins/download-monitor/)
+* [GD bbPress Tools](https://wordpress.org/plugins/gd-bbpress-tools/)
+* Wiki by WPMU Dev [(Gratisversionen)](https://wordpress.org/plugins/wordpress-wiki-plugin/)
