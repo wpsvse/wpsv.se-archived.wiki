@@ -12,7 +12,7 @@ _Det finns olika sätt att använda våra repos._
 
 ### Vill du ge feedback
 
-Klona vår huvudrepo och få med allt, tema och tillägg. Har du en egen installation av WordPress så klonar du denna mot /wp-content/. Det går även att ladda ner repon master som zip-fil.
+Klona vår huvudrepo och få med allt, tema och tillägg. Har du en egen installation av WordPress så klonar du denna mot roten / . Det går även att ladda ner repon master som zip-fil.
 
 ### Vill du bidra med kod 
 
