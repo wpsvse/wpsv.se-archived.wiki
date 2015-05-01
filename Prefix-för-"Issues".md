@@ -19,4 +19,7 @@ _För allt som är specifikt för BuddyPress_
 * **[JS]**
 _För allt sådant som direkt rör JavaScript_
 
+* **[Admin]**
+_För sådant som kräver administrativ konfiguration_
+
 Övriga mer generella ärenden eller sådant som berör flera delar behöver inte ha prefix (bara tydliga rubriker).
