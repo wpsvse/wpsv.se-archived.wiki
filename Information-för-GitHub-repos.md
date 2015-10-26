@@ -23,8 +23,8 @@ Tillgängliga repos:
 * [wpsvse/wpsvse-blog](https://github.com/wpsvse/wpsvse-blog) - Repo för bloggposttyp
 * [wpsvse/wpsvse-slider](https://github.com/wpsvse/wpsvse-slider) - Repo för sliderposttyp
 * [wpsvse/wpsvse-mark-resolved](https://github.com/wpsvse/wpsvse-mark-resolved) - Repo för forumtillägg med funktionalitet för att markera ämnen som lösta
-
-_(Klona temat till /wp-content/themes/, klona tillägg till /wp-content/plugins/)_
+* [wpsvse-forum-editor](https://github.com/wpsvse/wpsvse-forum-editor) - Repo med en anpassad version av TinyMCE för WordPress Sveriges forum.
+* [wpsvse-translators](https://github.com/wpsvse/wpsvse-translators) - Repo för anpassade posttyper, taxonomi och metaboxar för att hantera översättningslistning.
 
 # Externa tillägg
 
@@ -36,4 +36,6 @@ WordPress Sverige använder ett antal externa tillägg för funktionalitet. Du s
 * [bbPress Like Button](https://wordpress.org/plugins/bbpress-like-button/)
 * [Download Monitor](https://wordpress.org/plugins/download-monitor/)
 * [GD bbPress Tools](https://wordpress.org/plugins/gd-bbpress-tools/)
-* Wiki Pro by WPMU Dev ([Gratisversionen](https://wordpress.org/plugins/wordpress-wiki-plugin/))
+* [Formidable Forms](https://wordpress.org/plugins/formidable/)
+* [Enlighter](https://wordpress.org/plugins/enlighter/)
+* [Posts 2 Posts](https://wordpress.org/plugins/posts-to-posts/)
