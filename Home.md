@@ -5,7 +5,7 @@ Uvecklingsversion av WordPress Sverige. Det här är ett försök till samlad ut
 
 För diskussioner, använd [ärendesystemet (Issues)](https://github.com/wpsvse/wpsv.se/issues). Var inte rädda för att tycka till och säga ert!
 
-* [Projektplanering, mål och delmål](https://github.com/wpsvse/wpsv.se/wiki/Projektplanering,-m%C3%A5l-och-delm%C3%A5l)
+* [Ärendesystem (Issues)](https://github.com/wpsvse/wpsv.se/issues)
 * [Slack](https://wpsv.slack.com/)
 
 Grund till föreslagna förändringar
